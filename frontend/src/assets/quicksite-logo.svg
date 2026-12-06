@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="quicksite-gradient" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F731D8"/>
+      <stop offset=".5" stop-color="#8C2CF0"/>
+      <stop offset="1" stop-color="#2C5AF6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="38" stroke="url(#quicksite-gradient)" stroke-width="4.5"/>
+  <ellipse cx="50" cy="50" rx="18" ry="38" stroke="url(#quicksite-gradient)" stroke-width="3.5" opacity=".9"/>
+  <path d="M50 12v76M12 50h76" stroke="url(#quicksite-gradient)" stroke-width="3" opacity=".7"/>
+  <ellipse cx="50" cy="50" rx="46" ry="14" stroke="url(#quicksite-gradient)" stroke-width="4.5" transform="rotate(-22 50 50)"/>
+  <path d="M20 50q6 0 10-8t8 8 8-24 8 46 8-22 8-6q5 6 10 6" stroke="url(#quicksite-gradient)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

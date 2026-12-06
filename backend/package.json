@@ -1,0 +1,19 @@
+
+{
+  "name": "quicksite-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QuickSite CRM backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:db": "node scripts/test-db.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0",
+    "mysql2": "^3.26.1"
+  }
+}
